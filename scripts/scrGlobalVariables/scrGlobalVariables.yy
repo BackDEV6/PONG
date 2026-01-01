@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrGlobalVariables",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrGlobalVariables",
+  "parent":{
+    "name":"000Scripts",
+    "path":"folders/000Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
